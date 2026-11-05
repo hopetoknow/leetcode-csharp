@@ -26,4 +26,20 @@ public class Solution
 
         return sb.ToString();
     }
+
+    public string RemoveTrailingZeros2(string num)
+    {
+        int lastNonZero = num.Length - 1;
+
+        for (int i = lastNonZero; i >= 0; i--)
+        {
+            if (num[i] != '0')
+            {
+                lastNonZero = i;
+                break;
+            }
+        }
+
+        return num.Substring(0, lastNonZero + 1);
+    }
 }
