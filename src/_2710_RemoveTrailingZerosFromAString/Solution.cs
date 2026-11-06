@@ -42,4 +42,16 @@ public class Solution
 
         return num.Substring(0, lastNonZero + 1);
     }
+
+    public string RemoveTrailingZeros3(string num)
+    {
+        int lastNonZero = num.Length - 1;
+
+        while (num[lastNonZero] == '0')
+        {
+            lastNonZero--;
+        }
+
+        return num[..(lastNonZero + 1)];
+    }
 }
