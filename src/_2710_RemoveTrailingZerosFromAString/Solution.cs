@@ -54,4 +54,9 @@ public class Solution
 
         return num[..(lastNonZero + 1)];
     }
+
+    public string RemoveTrailingZeros4(string num)
+    {
+        return num.TrimEnd('0');
+    }
 }
